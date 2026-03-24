@@ -1,0 +1,5 @@
+{
+  "name": "Online Mud Cleaner",
+  "description": "Free online audio tool to reduce muddy low-mid frequencies (200–500 Hz). Upload a track, compare original and cleaned sound, and improve clarity using a simple EQ adjustment.",
+  "requestFramePermissions": []
+}
